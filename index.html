@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RMDL Construction - Building Excellence in the Philippines</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f4f4f4;
+        }
+
+        header {
+            background: linear-gradient(135deg, #1a5490 0%, #2c7bb6 100%);
+            color: white;
+            padding: 3rem 0;
+            text-align: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        header h1 {
+            font-size: 3rem;
+            margin-bottom: 0.5rem;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        section {
+            background: white;
+            margin: 2rem 0;
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            color: #1a5490;
+            margin-bottom: 1.5rem;
+            font-size: 2rem;
+            border-bottom: 3px solid #f39c12;
+            padding-bottom: 0.5rem;
+        }
+
+        .contact-info {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 1.5rem;
+        }
+
+        .contact-card {
+            display: flex;
+            align-items: center;
+            padding: 1.5rem;
+            background: #f8f9fa;
+            border-radius: 8px;
+            border-left: 4px solid #2c7bb6;
+        }
+
+        .contact-icon {
+            font-size: 2rem;
+            margin-right: 1rem;
+            color: #2c7bb6;
+        }
+
+        .contact-details h3 {
+            color: #1a5490;
+            margin-bottom: 0.5rem;
+        }
+
+        .contact-details p {
+            color: #666;
+        }
+
+        .photo-gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+            margin-top: 1.5rem;
+        }
+
+        .photo-card {
+            position: relative;
+            overflow: hidden;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            height: 250px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .photo-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+        }
+
+        .photo-placeholder {
+            color: white;
+            text-align: center;
+            padding: 2rem;
+        }
+
+        .photo-placeholder h4 {
+            font-size: 1.2rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .testimonials {
+            display: grid;
+            gap: 1.5rem;
+            margin-top: 1.5rem;
+        }
+
+        .testimonial-card {
+            background: #f8f9fa;
+            padding: 2rem;
+            border-radius: 8px;
+            border-left: 4px solid #f39c12;
+            position: relative;
+        }
+
+        .testimonial-quote {
+            font-style: italic;
+            color: #555;
+            margin-bottom: 1rem;
+            line-height: 1.8;
+            font-size: 1.1rem;
+        }
+
+        .testimonial-quote::before {
+            content: '"';
+            font-size: 3rem;
+            color: #2c7bb6;
+            position: absolute;
+            top: 1rem;
+            left: 1rem;
+            opacity: 0.3;
+        }
+
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+            margin-top: 1rem;
+        }
+
+        .author-avatar {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #2c7bb6 0%, #1a5490 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: bold;
+            margin-right: 1rem;
+            font-size: 1.2rem;
+        }
+
+        .author-info h4 {
+            color: #1a5490;
+            margin-bottom: 0.25rem;
+        }
+
+        .author-info p {
+            color: #888;
+            font-size: 0.9rem;
+        }
+
+        .rating {
+            color: #f39c12;
+            margin-top: 0.5rem;
+            font-size: 1.2rem;
+        }
+
+        footer {
+            background: #1a5490;
+            color: white;
+            text-align: center;
+            padding: 2rem;
+            margin-top: 3rem;
+        }
+
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2rem;
+            }
+
+            .container {
+                padding: 1rem;
+            }
+
+            section {
+                padding: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>RMDL Construction</h1>
+        <p>Building Excellence in the Philippines</p>
+    </header>
+
+    <div class="container">
+        <!-- Contact Information Section -->
+        <section id="contact">
+            <h2>Contact Us</h2>
+            <div class="contact-info">
+                <div class="contact-card">
+                    <div class="contact-icon">📞</div>
+                    <div class="contact-details">
+                        <h3>Phone</h3>
+                        <p>+63 912 345 6789</p>
+                        <p>+63 917 987 6543</p>
+                    </div>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon">✉️</div>
+                    <div class="contact-details">
+                        <h3>Email</h3>
+                        <p>info@rmdlconstruction.ph</p>
+                        <p>projects@rmdlconstruction.ph</p>
+                    </div>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon">📍</div>
+                    <div class="contact-details">
+                        <h3>Office Location</h3>
+                        <p>Makati City, Metro Manila</p>
+                        <p>Philippines</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Photo Gallery Section -->
+        <section id="gallery">
+            <h2>Our Projects</h2>
+            <div class="photo-gallery">
+                <div class="photo-card">
+                    <div class="photo-placeholder">
+                        <h4>Residential Complex</h4>
+                        <p>Modern living spaces</p>
+                    </div>
+                </div>
+                <div class="photo-card" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                    <div class="photo-placeholder">
+                        <h4>Commercial Building</h4>
+                        <p>Business district project</p>
+                    </div>
+                </div>
+                <div class="photo-card" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                    <div class="photo-placeholder">
+                        <h4>Infrastructure</h4>
+                        <p>Roads and bridges</p>
+                    </div>
+                </div>
+                <div class="photo-card" style="background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);">
+                    <div class="photo-placeholder">
+                        <h4>Renovation Project</h4>
+                        <p>Heritage restoration</p>
+                    </div>
+                </div>
+                <div class="photo-card" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);">
+                    <div class="photo-placeholder">
+                        <h4>Industrial Facility</h4>
+                        <p>Manufacturing plant</p>
+                    </div>
+                </div>
+                <div class="photo-card" style="background: linear-gradient(135deg, #30cfd0 0%, #330867 100%);">
+                    <div class="photo-placeholder">
+                        <h4>Resort Development</h4>
+                        <p>Luxury accommodations</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section id="testimonials">
+            <h2>Client Testimonials</h2>
+            <div class="testimonials">
+                <div class="testimonial-card">
+                    <p class="testimonial-quote">RMDL Construction exceeded our expectations with their professionalism and attention to detail. Our commercial building was completed on time and within budget. Their team was responsive and handled every challenge with expertise.</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">MR</div>
+                        <div class="author-info">
+                            <h4>Maria Rodriguez</h4>
+                            <p>CEO, Rodriguez Enterprises</p>
+                            <div class="rating">⭐⭐⭐⭐⭐</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <p class="testimonial-quote">We hired RMDL for our residential complex project and couldn't be happier. Their craftsmanship is top-notch, and they maintained excellent communication throughout the entire process. Highly recommended for any construction needs!</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">JS</div>
+                        <div class="author-info">
+                            <h4>Juan Santos</h4>
+                            <p>Property Developer</p>
+                            <div class="rating">⭐⭐⭐⭐⭐</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <p class="testimonial-quote">Working with RMDL on our infrastructure project was a fantastic experience. Their engineering expertise and commitment to quality ensured that our bridge construction met all safety standards and was delivered ahead of schedule.</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">AL</div>
+                        <div class="author-info">
+                            <h4>Antonio Lopez</h4>
+                            <p>Municipal Engineer</p>
+                            <div class="rating">⭐⭐⭐⭐⭐</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <p class="testimonial-quote">RMDL transformed our old warehouse into a modern facility that perfectly suits our business needs. Their innovative solutions and dedication to client satisfaction made the renovation process smooth and stress-free.</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">TC</div>
+                        <div class="author-info">
+                            <h4>Teresa Cruz</h4>
+                            <p>Operations Manager, Cruz Logistics</p>
+                            <div class="rating">⭐⭐⭐⭐⭐</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 RMDL Construction. Building the Future of the Philippines.</p>
+        <p>Trusted. Professional. Reliable.</p>
+    </footer>
+</body>
+</html>
